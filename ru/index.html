@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerosine Lab — независимая игровая студия</title>
+<meta name="description" content="Kerosine Lab — независимая студия, которая делает короткие и тщательно сделанные игры для Android.">
+<meta name="theme-color" content="#f3f0e7">
+<link rel="canonical" href="https://kerosinelab.com/ru/">
+<link rel="alternate" hreflang="en" href="https://kerosinelab.com/">
+<link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/">
+<link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/">
+<link rel="alternate" hreflang="x-default" href="https://kerosinelab.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kerosine Lab — независимая игровая студия">
+<meta property="og:description" content="Kerosine Lab — независимая студия, которая делает короткие и тщательно сделанные игры для Android.">
+<meta property="og:url" content="https://kerosinelab.com/ru/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="/ru/" aria-label="Kerosine Lab — на главную">
+      <span>Kerosine</span><span class="mark-lab frame">Lab</span>
+    </a>
+    <nav class="nav" aria-label="Меню">
+      <a href="/ru/#games">Игры</a>
+      <a href="/ru/#rules">Правила</a>
+      <a href="/ru/privacy.html">Приватность</a>
+      <a href="/ru/#contact">Связь</a>
+    </nav>
+    <nav class="langs" aria-label="Язык">
+      <a href="/" hreflang="en" lang="en" title="English">EN</a>
+      <a href="/ru/" hreflang="ru" lang="ru" title="Русский" aria-current="true">RU</a>
+      <a href="/ro/" hreflang="ro" lang="ro" title="Română">RO</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="stage">
+    <div class="wrap">
+      <div>
+        <p class="tag">Независимая игровая студия · с 2026 года</p>
+        <h1>Игры на одну партию — пока закипает чайник.</h1>
+        <p class="lede">Kerosine Lab делает короткие игры для Android — и делает их тщательно. Без регистрации, без спешки и без рекламы посреди хода.</p>
+      </div>
+
+      <div>
+        <div class="pg-bar">
+          <span class="pg-tab">playground.lvl</span>
+          <span class="pg-readout" aria-hidden="true">x <b id="rx">00</b> · y <b id="ry">00</b></span>
+        </div>
+        <div class="pg" id="pg">
+          <div class="pg-inner" aria-hidden="true">
+            <div class="ruler-corner"></div>
+            <div class="ruler ruler-x"><i class="mk mk-x"></i></div>
+            <div class="ruler ruler-y"><i class="mk mk-y"></i></div>
+            <div class="field">
+              <div class="cross cross-x"></div>
+              <div class="cross cross-y"></div>
+              <div class="selbox frame"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pg-foot">
+          <span>Двигайте блоки. Очков здесь не считают.</span>
+          <button class="btn" id="pg-reset" type="button">Сбросить уровень</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="games">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">01</span>
+        <h2>Игры</h2>
+        <span class="sec-meta">над чем мы работаем</span>
+      </header>
+      <div class="levels levels-one">
+        <article class="level frame frame-hover" data-label="level_01">
+          <div class="level-art"><img src="/assets/jelly-blocks.svg" width="262" height="262" alt="Jelly Blocks: поле 8 на 8 с разноцветными желейными блоками" loading="lazy"></div>
+          <div>
+            <p class="level-no">Уровень 01</p>
+            <h3>Jelly Blocks <span class="wt">рабочее название</span></h3>
+            <p>Блок-пазл 8×8, где каждая фигура дрожит, как желе. Заполняйте ряды и столбцы, чтобы их очистить, собирайте комбо и возвращайтесь каждый день за новым испытанием.</p>
+            <dl class="spec">
+              <div><dt>Жанр</dt><dd>Головоломка</dd></div>
+              <div><dt>Платформа</dt><dd>Android</dd></div>
+              <div><dt>Статус</dt><dd><span class="dot dot-testing"></span>В тесте</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="level-next">
+          <p class="level-no">Уровень 02</p>
+          <p class="loading">загрузка<span class="caret"></span></p>
+          <p>Следующая игра пока в блокноте.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rules">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">02</span>
+        <h2>Правила дома</h2>
+        <span class="sec-meta">для каждой нашей игры</span>
+      </header>
+      <ol class="rules">
+        <li><b>Реклама ждёт своей очереди.</b><span>Никогда во время хода. Полноэкранная реклама может появиться между партиями — и нечасто.</span></li>
+        <li><b>Видео — только по вашему желанию.</b><span>Видео запускается, только если вы сами нажмёте, чтобы получить ещё один шанс. Откажетесь — ничего не потеряете.</span></li>
+        <li><b>Без регистрации.</b><span>Мы не спрашиваем, кто вы. Прогресс хранится на вашем телефоне, а не на наших серверах — их у нас просто нет.</span></li>
+        <li><b>Играйте без интернета.</b><span>Нет связи? Играйте дальше. Просто не загрузится реклама.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">03</span>
+        <h2>Связь</h2>
+        <span class="sec-meta">ошибки · идеи · сотрудничество</span>
+      </header>
+      <div class="contact">
+        <a class="mail frame frame-hover" data-label="mailto" href="mailto:hello@kerosinelab.com">hello@kerosinelab.com</a>
+        <p>Нашли ошибку? Напишите модель телефона и версию Android — так мы исправим её быстрее.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Kerosine Lab</span>
+    <span class="foot-links"><a href="/ru/privacy.html">Политика конфиденциальности</a><a href="#main">Наверх</a></span>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

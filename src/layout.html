@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#f3f0e7">
+{{head}}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="{{base}}/" aria-label="{{homeLabel}}">
+      <span>Kerosine</span><span class="mark-lab frame">Lab</span>
+    </a>
+    <nav class="nav" aria-label="{{navLabel}}">
+      <a href="{{base}}/#games">{{navGames}}</a>
+      <a href="{{base}}/#rules">{{navRules}}</a>
+      <a href="{{base}}/privacy.html"{{privacyCurrent}}>{{navPrivacy}}</a>
+      <a href="{{base}}/#contact">{{navContact}}</a>
+    </nav>
+    <nav class="langs" aria-label="{{langLabel}}">
+      {{langSwitch}}
+    </nav>
+  </div>
+</header>
+
+{{main}}
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Kerosine Lab</span>
+    <span class="foot-links"><a href="{{base}}/privacy.html">{{footPrivacy}}</a><a href="#main">{{footTop}}</a></span>
+  </div>
+</footer>
+{{scripts}}
+</body>
+</html>

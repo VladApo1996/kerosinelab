@@ -1,0 +1,77 @@
+<main id="main">
+  <section class="stage">
+    <div class="wrap">
+      <div>
+        <p class="tag">{{tag}}</p>
+        <h1>{{h1}}</h1>
+        <p class="lede">{{lede}}</p>
+      </div>
+
+      <div>
+        <div class="pg-bar">
+          <span class="pg-tab">playground.lvl</span>
+          <span class="pg-readout" aria-hidden="true">x <b id="rx">00</b> · y <b id="ry">00</b></span>
+        </div>
+        <div class="pg" id="pg">
+          <div class="pg-inner" aria-hidden="true">
+            <div class="ruler-corner"></div>
+            <div class="ruler ruler-x"><i class="mk mk-x"></i></div>
+            <div class="ruler ruler-y"><i class="mk mk-y"></i></div>
+            <div class="field">
+              <div class="cross cross-x"></div>
+              <div class="cross cross-y"></div>
+              <div class="selbox frame"></div>
+            </div>
+          </div>
+        </div>
+        <div class="pg-foot">
+          <span>{{pgHint}}</span>
+          <button class="btn" id="pg-reset" type="button">{{pgReset}}</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="games">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">01</span>
+        <h2>{{gamesTitle}}</h2>
+        <span class="sec-meta">{{gamesMeta}}</span>
+      </header>
+      <div class="{{levelsClass}}">
+        {{games}}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rules">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">02</span>
+        <h2>{{rulesTitle}}</h2>
+        <span class="sec-meta">{{rulesMeta}}</span>
+      </header>
+      <ol class="rules">
+        <li><b>{{r1b}}</b><span>{{r1t}}</span></li>
+        <li><b>{{r2b}}</b><span>{{r2t}}</span></li>
+        <li><b>{{r3b}}</b><span>{{r3t}}</span></li>
+        <li><b>{{r4b}}</b><span>{{r4t}}</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-no">03</span>
+        <h2>{{contactTitle}}</h2>
+        <span class="sec-meta">{{contactMeta}}</span>
+      </header>
+      <div class="contact">
+        <a class="mail frame frame-hover" data-label="mailto" href="mailto:hello@kerosinelab.com">hello@kerosinelab.com</a>
+        <p>{{contactText}}</p>
+      </div>
+    </div>
+  </section>
+</main>

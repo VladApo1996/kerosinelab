@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kerosinelab.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ru/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ro/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/privacy.html"/>
+  </url>
+</urlset>
