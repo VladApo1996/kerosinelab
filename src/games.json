@@ -8,7 +8,7 @@
     "platform": "Android",
     "status": "testing",
     "play": null,
-    "beta": "/beta.html",
+    "beta": "/beta",
     "genre": {
       "en": "Puzzle",
       "ru": "Головоломка",

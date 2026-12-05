@@ -40,7 +40,9 @@ const layout = read('src/layout.html');
 
 // ---------- helpers ----------
 const base = (l) => (l === DEFAULT ? '' : `/${l}`);
-const pageUrl = (l, file) => `${SITE}${base(l)}/${file === 'index.html' ? '' : file}`;
+// Clean URLs: links say /beta, GitHub Pages serves beta.html for it (the .html address keeps working too).
+const slug = (file) => (file === 'index.html' ? '' : file.replace(/\.html$/, ''));
+const pageUrl = (l, file) => `${SITE}${base(l)}/${slug(file)}`;
 const pad2 = (n) => String(n).padStart(2, '0');
 
 function fill(tpl, vars, where) {
@@ -52,7 +54,7 @@ function fill(tpl, vars, where) {
 
 function langSwitch(current, file) {
   return LANGS.map((l) => {
-    const href = `${base(l)}/${file === 'index.html' ? '' : file}`;
+    const href = `${base(l)}/${slug(file)}`;
     const cur = l === current ? ' aria-current="true"' : '';
     return `<a href="${href}" hreflang="${l}" lang="${l}" title="${dict[l].langName}"${cur}>${l.toUpperCase()}</a>`;
   }).join('\n      ');

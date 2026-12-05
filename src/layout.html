@@ -7,6 +7,7 @@
 <meta name="description" content="{{description}}">
 <meta name="theme-color" content="#f3f0e7">
 {{head}}
+<script>if (/\.html$/.test(location.pathname)) history.replaceState(null, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -21,7 +22,7 @@
     <nav class="nav" aria-label="{{navLabel}}">
       <a href="{{base}}/#games">{{navGames}}</a>
       <a href="{{base}}/#rules">{{navRules}}</a>
-      <a href="{{base}}/privacy.html"{{privacyCurrent}}>{{navPrivacy}}</a>
+      <a href="{{base}}/privacy"{{privacyCurrent}}>{{navPrivacy}}</a>
       <a href="{{base}}/#contact">{{navContact}}</a>
     </nav>
     <nav class="langs" aria-label="{{langLabel}}">
@@ -35,7 +36,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Kerosine Lab</span>
-    <span class="foot-links"><a href="{{base}}/privacy.html">{{footPrivacy}}</a><a href="#main">{{footTop}}</a></span>
+    <span class="foot-links"><a href="{{base}}/privacy">{{footPrivacy}}</a><a href="#main">{{footTop}}</a></span>
   </div>
 </footer>
 {{scripts}}
