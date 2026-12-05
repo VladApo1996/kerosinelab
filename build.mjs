@@ -9,11 +9,17 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://kerosinelab.com';
 const LANGS = ['en', 'ru', 'ro']; // first one is the default, served from the root
 const DEFAULT = LANGS[0];
-// Wobblox closed test: Google Group (anyone can join) → Play opt-in page → store page.
+// Closed tests: one Google Group (anyone can join) for all games → each game's Play opt-in page → its store page.
+const BETA_GROUP = 'https://groups.google.com/g/wobblox-testers';
+const BETA_GAMES = [
+  { name: 'Wobblox', pkg: 'com.kerosinelab.blocks' },
+  { name: 'Floppy Tower', pkg: 'com.kerosinelab.tower' },
+];
+const betaButtons = (url) => BETA_GAMES.map((g) => `<a class="btn" href="${url(g.pkg)}" rel="noopener">${g.name}</a>`).join(' ');
 const BETA = {
-  groupUrl: 'https://groups.google.com/g/wobblox-testers',
-  optInUrl: 'https://play.google.com/apps/testing/com.kerosinelab.blocks',
-  storeUrl: 'https://play.google.com/store/apps/details?id=com.kerosinelab.blocks',
+  groupUrl: BETA_GROUP,
+  optInButtons: betaButtons((p) => `https://play.google.com/apps/testing/${p}`),
+  storeButtons: betaButtons((p) => `https://play.google.com/store/apps/details?id=${p}`),
 };
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');

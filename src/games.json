@@ -24,5 +24,31 @@
       "ru": "Wobblox: поле 8 на 8 с разноцветными желейными блоками",
       "ro": "Wobblox: o tablă 8 pe 8 cu blocuri colorate de jeleu"
     }
+  },
+  {
+    "id": "floppy-tower",
+    "level": 2,
+    "name": "Floppy Tower",
+    "workingTitle": false,
+    "art": "/assets/floppy-tower.svg",
+    "platform": "Android",
+    "status": "testing",
+    "play": null,
+    "beta": "/beta",
+    "genre": {
+      "en": "Arcade",
+      "ru": "Аркада",
+      "ro": "Arcade"
+    },
+    "desc": {
+      "en": "Drop wobbly jelly guys onto each other’s heads and build a swaying tower. Climb from the city rooftops through the clouds and a stormy sky toward space, without letting it all come down.",
+      "ru": "Бросайте шатких желейных человечков друг другу на головы и стройте раскачивающуюся башню. Поднимайтесь от крыш города через облака и грозовое небо к космосу — только не дайте всему рухнуть.",
+      "ro": "Lasă omuleți de jeleu unul pe capul altuia și construiește un turn care se leagănă. Urcă de pe acoperișurile orașului, prin nori și cerul furtunos, spre spațiu, fără să lași totul să cadă."
+    },
+    "alt": {
+      "en": "Floppy Tower: three jelly guys standing on each other’s heads",
+      "ru": "Floppy Tower: три желейных человечка стоят друг у друга на головах",
+      "ro": "Floppy Tower: trei omuleți de jeleu stând unul pe capul altuia"
+    }
   }
 ]

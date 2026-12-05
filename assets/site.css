@@ -317,6 +317,7 @@ h1 {
 .steps li::before { content: counter(step, decimal-leading-zero); grid-row: span 3; font: 600 13px/1.9 var(--mono); color: var(--sel); }
 .steps b { font-size: 21px; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); }
 .paper .steps .btn { justify-self: start; margin-top: 10px; color: var(--ink); text-decoration: none; }
+.steps .btns { display: flex; flex-wrap: wrap; gap: 0 10px; }
 .paper .steps .btn:hover { color: var(--sel); }
 .short p { margin: 0 0 6px; }
 .short p:last-child { margin: 0; }
