@@ -9,6 +9,12 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://kerosinelab.com';
 const LANGS = ['en', 'ru', 'ro']; // first one is the default, served from the root
 const DEFAULT = LANGS[0];
+// Wobblox closed test: Google Group (anyone can join) → Play opt-in page → store page.
+const BETA = {
+  groupUrl: 'https://groups.google.com/g/wobblox-testers',
+  optInUrl: 'https://play.google.com/apps/testing/com.kerosinelab.blocks',
+  storeUrl: 'https://play.google.com/store/apps/details?id=com.kerosinelab.blocks',
+};
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const written = [];
@@ -63,7 +69,11 @@ function renderGames(l) {
   const cards = games.map((g) => {
     const no = pad2(g.level);
     const wt = g.workingTitle ? ` <span class="wt">${t.workingTitle}</span>` : '';
-    const play = g.play ? `\n            <p class="level-play"><a class="btn" href="${g.play}" rel="noopener">${t.playOn}</a></p>` : '';
+    const play = g.play
+      ? `\n            <p class="level-play"><a class="btn" href="${g.play}" rel="noopener">${t.playOn}</a></p>`
+      : g.beta
+        ? `\n            <p class="level-play"><a class="btn" href="${base(l)}${g.beta}">${t.joinBeta}</a></p>`
+        : '';
     return `<article class="level frame frame-hover" data-label="level_${no}">
           <div class="level-art"><img src="${g.art}" width="262" height="262" alt="${g.alt[l]}" loading="lazy"></div>
           <div>
@@ -116,7 +126,7 @@ function page(l, file, { title, description, main, scripts = '', head = null, pr
 const homeTpl = read('src/home.html');
 for (const l of LANGS) {
   const t = dict[l];
-  const main = fill(homeTpl, { ...t, games: renderGames(l), levelsClass: games.length === 1 ? 'levels levels-one' : 'levels' }, `home (${l})`);
+  const main = fill(homeTpl, { ...t, base: base(l), games: renderGames(l), levelsClass: games.length === 1 ? 'levels levels-one' : 'levels' }, `home (${l})`);
   write(`${base(l).slice(1)}/index.html`.replace(/^\//, ''), page(l, 'index.html', {
     title: t.homeTitle,
     description: t.homeDesc,
@@ -130,6 +140,15 @@ for (const l of LANGS) {
     privacyCurrent: true,
   }));
 }
+const betaTpl = read('src/beta.html');
+for (const l of LANGS) {
+  const t = dict[l];
+  write(`${base(l).slice(1)}/beta.html`.replace(/^\//, ''), page(l, 'beta.html', {
+    title: t.betaTitle,
+    description: t.betaDesc,
+    main: fill(betaTpl, { ...t, ...BETA }, `beta (${l})`),
+  }));
+}
 write('404.html', page(DEFAULT, '404.html', {
   title: dict[DEFAULT].notFoundTitle,
   description: dict[DEFAULT].homeDesc,
@@ -140,7 +159,7 @@ write('404.html', page(DEFAULT, '404.html', {
 
 // ---------- sitemap + robots ----------
 const urls = [];
-for (const file of ['index.html', 'privacy.html']) {
+for (const file of ['index.html', 'beta.html', 'privacy.html']) {
   for (const l of LANGS) {
     const alts = LANGS.map((a) => `    <xhtml:link rel="alternate" hreflang="${a}" href="${pageUrl(a, file)}"/>`).join('\n');
     urls.push(`  <url>\n    <loc>${pageUrl(l, file)}</loc>\n${alts}\n  </url>`);

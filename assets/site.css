@@ -305,6 +305,28 @@ h1 {
 .lost-alt + p:not(.lost-alt) { margin-top: 32px; }
 .lost-alt a { color: var(--sel); }
 .meta-line { margin: 0 0 6px; font: 500 12px/1.4 var(--mono); text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+
+/* beta page: one column, numbered steps with a button each */
+.doc-solo .wrap { grid-template-columns: minmax(0, 1fr); }
+.doc-solo .paper .note { margin-top: 20px; }
+.steps { list-style: none; margin: 32px 0 0; padding: 0; counter-reset: step; border-top: 1px solid var(--ink); }
+.paper .steps li {
+  counter-increment: step; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 6px 14px;
+  margin: 0; padding: 22px 0 24px; border-bottom: 1px solid var(--grid-2);
+}
+.steps li::before { content: counter(step, decimal-leading-zero); grid-row: span 3; font: 600 13px/1.9 var(--mono); color: var(--sel); }
+.steps b { font-size: 21px; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); }
+.paper .steps .btn { justify-self: start; margin-top: 10px; color: var(--ink); text-decoration: none; }
+.paper .steps .btn:hover { color: var(--sel); }
+.short p { margin: 0 0 6px; }
+.short p:last-child { margin: 0; }
+
+/* home: beta call-out under the header */
+.beta-strip { background: var(--sel-soft); border-bottom: 1px solid var(--ink); }
+.beta-strip .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding-top: 12px; padding-bottom: 12px; font-weight: 600; }
+.beta-strip .dot { margin-right: 0; }
+.beta-strip .btn { margin-left: auto; text-decoration: none; }
+@media (max-width: 640px) { .beta-strip .btn { margin-left: 0; } }
 @media (max-width: 860px) {
   .doc .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 44px; }
   .toc { display: none; }

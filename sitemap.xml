@@ -19,6 +19,24 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/"/>
   </url>
   <url>
+    <loc>https://kerosinelab.com/beta.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/beta.html"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ru/beta.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/beta.html"/>
+  </url>
+  <url>
+    <loc>https://kerosinelab.com/ro/beta.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/beta.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://kerosinelab.com/ro/beta.html"/>
+  </url>
+  <url>
     <loc>https://kerosinelab.com/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kerosinelab.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kerosinelab.com/ru/privacy.html"/>

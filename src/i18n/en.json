@@ -10,7 +10,6 @@
   "navContact": "Contact",
   "footPrivacy": "Privacy policy",
   "footTop": "Back to top",
-
   "homeTitle": "Kerosine Lab — independent game studio",
   "homeDesc": "Kerosine Lab is an independent studio making short, carefully built games for Android.",
   "tag": "Independent game studio · since 2026",
@@ -18,7 +17,6 @@
   "lede": "Kerosine Lab makes short, carefully built games for Android. No sign-up, no pressure, and never an ad in the middle of a move.",
   "pgHint": "Drag the blocks. There’s no score here.",
   "pgReset": "Reset level",
-
   "gamesTitle": "Games",
   "gamesMeta": "what we’re making",
   "levelWord": "Level",
@@ -32,7 +30,6 @@
   "playOn": "Google Play",
   "nextLoading": "loading",
   "nextText": "The next game is still in the sketchbook.",
-
   "rulesTitle": "House rules",
   "rulesMeta": "for every game we ship",
   "r1b": "Ads wait their turn.",
@@ -43,12 +40,35 @@
   "r3t": "We don’t ask who you are. Your progress is saved on your phone, not on our servers — we don’t have any.",
   "r4b": "Plays offline.",
   "r4t": "No connection? Keep playing. The ads just won’t load.",
-
   "contactTitle": "Contact",
   "contactMeta": "bugs · ideas · business",
   "contactText": "Found a bug? Tell us your phone model and Android version — it helps us fix it faster.",
-
   "privacyTitle": "Privacy policy — Kerosine Lab",
   "privacyDesc": "How games by Kerosine Lab handle your information.",
-  "notFoundTitle": "Level not found — Kerosine Lab"
+  "notFoundTitle": "Level not found — Kerosine Lab",
+  "betaStrip": "Wobblox is in beta. Help us test it on Android.",
+  "betaStripBtn": "Join the beta",
+  "joinBeta": "Join the beta",
+  "betaTitle": "Wobblox beta — Kerosine Lab",
+  "betaDesc": "Join the Wobblox beta on Android: three steps, about two minutes.",
+  "betaTag": "Beta test · Android",
+  "betaH1": "Play Wobblox before everyone else.",
+  "betaLede": "Wobblox is our jelly block puzzle. Before Google lets us release it to everyone, real players have to test it for 14 days. Join in: it takes about two minutes.",
+  "betaAndroidNote": "Android only. iPhone isn’t supported yet.",
+  "betaStep1T": "Join the testers group",
+  "betaStep1Text": "Open the group and press “Join group”. Use the same Google account as on your Android phone.",
+  "betaStep1Btn": "Open the group",
+  "betaStep2T": "Become a tester",
+  "betaStep2Text": "Open the test page and press “Become a tester”. If the page says it’s unavailable, wait a minute after step 1 and try again.",
+  "betaStep2Btn": "Open the test page",
+  "betaStep3T": "Install Wobblox",
+  "betaStep3Text": "Install the game from Google Play like any other app. It can take a few minutes to show up after step 2.",
+  "betaStep3Btn": "Open in Google Play",
+  "betaKeepT": "One request: keep it for 14 days.",
+  "betaKeepText": "Google counts testers who keep the game installed for 14 days in a row. Play whenever you like: even one round a day helps.",
+  "betaFeedbackT": "Tell us what you think",
+  "betaFeedbackText": "Bugs, ideas, “this is too hard”: write to us, or leave a review in Google Play. Only we can see reviews from beta testers.",
+  "betaPrivacyT": "Privacy",
+  "betaPrivacyText": "Only we can see who is in the group. We won’t send you mail, except maybe one short note when the game is out. You can leave the beta at any time on the test page or in the group.",
+  "betaKeepLabel": "14 days"
 }
