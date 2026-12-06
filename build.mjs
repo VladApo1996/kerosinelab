@@ -14,6 +14,7 @@ const BETA_GROUP = 'https://groups.google.com/g/wobblox-testers';
 const BETA_GAMES = [
   { name: 'Wobblox', pkg: 'com.kerosinelab.blocks' },
   { name: 'Floppy Tower', pkg: 'com.kerosinelab.tower' },
+  { name: 'DProtect: Survivor', pkg: 'com.kerosinelab.dprotectsurvivor' },
 ];
 const betaButtons = (url) => BETA_GAMES.map((g) => `<a class="btn" href="${url(g.pkg)}" rel="noopener">${g.name}</a>`).join(' ');
 const BETA = {

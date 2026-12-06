@@ -50,5 +50,31 @@
       "ru": "Floppy Tower: три желейных человечка стоят друг у друга на головах",
       "ro": "Floppy Tower: trei omuleți de jeleu stând unul pe capul altuia"
     }
+  },
+  {
+    "id": "dprotect-survivor",
+    "level": 3,
+    "name": "DProtect: Survivor",
+    "workingTitle": false,
+    "art": "/assets/dprotect-survivor.jpg",
+    "platform": "Android",
+    "status": "testing",
+    "play": null,
+    "beta": "/beta",
+    "genre": {
+      "en": "Action",
+      "ru": "Экшен",
+      "ro": "Acțiune"
+    },
+    "desc": {
+      "en": "Hold out against a zombie horde in the wasteland. Move with one finger while your operative fires on his own, pick upgrades as you level up, build an arsenal of drones, lightning and fire, and take down giant worms that burst out of the ground.",
+      "ru": "Выстойте против орды зомби в пустоши. Ведите пальцем — оператор стреляет сам. Выбирайте улучшения с каждым уровнем, собирайте арсенал из дронов, молний и огня и побеждайте гигантских червей, вырывающихся из-под земли.",
+      "ro": "Rezistă în fața unei hoarde de zombi în pustiu. Mișcă-te cu un deget, iar operatorul trage singur. Alege îmbunătățiri la fiecare nivel, adună un arsenal de drone, fulgere și flăcări și doboară viermii uriași care țâșnesc din pământ."
+    },
+    "alt": {
+      "en": "DProtect: Survivor: an operative in an orange helmet with a glowing visor",
+      "ru": "DProtect: Survivor: оператор в оранжевом шлеме со светящимся визором",
+      "ro": "DProtect: Survivor: un operator cu cască portocalie și vizor strălucitor"
+    }
   }
 ]
