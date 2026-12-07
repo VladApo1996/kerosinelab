@@ -49,15 +49,22 @@
       <p>Wobblox este puzzle-ul nostru cu blocuri de jeleu. Floppy Tower este un turn șubred din omuleți de jeleu care urcă din oraș spre spațiu. DProtect: Survivor este un shooter 3D cu hoarde de zombi și viermi uriași ca boși. Înainte ca Google să ne lase să lansăm un joc pentru toți, el trebuie testat de jucători reali timp de 14 zile. Alătură-te: durează cam două minute.</p>
       <p class="note">Doar Android. iPhone nu este încă suportat.</p>
 
+      <!-- shown only inside in-app browsers (Telegram, Instagram…): Google isn't signed in there -->
+      <div class="short frame inapp" id="inapp" hidden>
+        <p><b>Deschide această pagină în Chrome.</b></p>
+        <p>Ai deschis-o într-o aplicație (Telegram, Instagram…). Acolo nu ești conectat la Google, așa că grupul și Google Play nu te vor lăsa să intri. Apasă ⋮ → „Open in…” („Deschide în browser”) sau butonul de mai jos.</p>
+        <p><a class="btn" id="inapp-open" href="#">Deschide în Chrome</a></p>
+      </div>
+
       <ol class="steps">
         <li>
           <b>Intră în grupul de testeri</b>
-          <span>Deschide grupul și apasă „Alătură-te grupului”. Folosește același cont Google ca pe telefonul tău Android. Un singur grup pentru toate jocurile noastre.</span>
+          <span>Deschide grupul și apasă „Alătură-te grupului” lângă numele lui (dacă cere, conectează-te la Google). Folosește același cont Google ca pe telefonul tău Android. Un singur grup pentru toate jocurile noastre.</span>
           <a class="btn" href="https://groups.google.com/g/wobblox-testers" rel="noopener">Deschide grupul</a>
         </li>
         <li>
           <b>Devino tester</b>
-          <span>Deschide pagina testului jocului dorit și apasă „Devino tester”. Vrei mai multe? Fă asta pe fiecare pagină. Dacă pagina nu e disponibilă, așteaptă un minut după pasul 1 și încearcă din nou.</span>
+          <span>Deschide pagina testului jocului dorit și apasă „Devino tester”. Vrei mai multe? Fă asta pe fiecare pagină. Dacă scrie „Aplicația nu este disponibilă”, încă nu ai intrat în grup sau ești conectat cu alt cont Google: fă pasul 1, așteaptă un minut și încearcă din nou.</span>
           <span class="btns"><a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.blocks" rel="noopener">Wobblox</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.tower" rel="noopener">Floppy Tower</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.dprotectsurvivor" rel="noopener">DProtect: Survivor</a></span>
         </li>
         <li>
@@ -81,6 +88,16 @@
     </article>
   </div>
 </main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  if (!/Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|MicroMessenger|musical_ly|BytedanceWebview|Snapchat|; wv\)/i.test(ua)) return;
+  var box = document.getElementById('inapp'), btn = document.getElementById('inapp-open');
+  box.hidden = false;
+  if (/Android/i.test(ua)) btn.href = 'intent://' + location.host + location.pathname + '#Intent;scheme=https;package=com.android.chrome;end';
+  else btn.parentNode.style.display = 'none';
+})();
+</script>
 
 
 <footer class="foot">

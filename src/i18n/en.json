@@ -54,10 +54,10 @@
   "betaLede": "Wobblox is our jelly block puzzle. Floppy Tower is a wobbly tower of jelly guys that climbs from the city toward space. DProtect: Survivor is a 3D zombie-horde shooter with giant worm bosses. Before Google lets us release a game to everyone, real players have to test it for 14 days. Join in: it takes about two minutes.",
   "betaAndroidNote": "Android only. iPhone isn’t supported yet.",
   "betaStep1T": "Join the testers group",
-  "betaStep1Text": "Open the group and press “Join group”. Use the same Google account as on your Android phone. One group covers all our games.",
+  "betaStep1Text": "Open the group and press “Join group” next to its name (sign in to Google if it asks). Use the same Google account as on your Android phone. One group covers all our games.",
   "betaStep1Btn": "Open the group",
   "betaStep2T": "Become a tester",
-  "betaStep2Text": "Open the test page of the game you want and press “Become a tester”. Want more than one? Do it on each page. If a page says it’s unavailable, wait a minute after step 1 and try again.",
+  "betaStep2Text": "Open the test page of the game you want and press “Become a tester”. Want more than one? Do it on each page. If it says “App not available”, you haven’t joined the group yet or you’re signed in to another Google account: finish step 1, wait a minute and try again.",
   "betaStep3T": "Install the game",
   "betaStep3Text": "Install it from Google Play like any other app. It can take a few minutes to show up after step 2.",
   "betaKeepT": "One request: keep it for 14 days.",
@@ -66,5 +66,8 @@
   "betaFeedbackText": "Bugs, ideas, “this is too hard”: write to us, or leave a review in Google Play. Only we can see reviews from beta testers.",
   "betaPrivacyT": "Privacy",
   "betaPrivacyText": "Only we can see who is in the group. We won’t send you mail, except maybe one short note when the game is out. You can leave the beta at any time on the test page or in the group.",
-  "betaKeepLabel": "14 days"
+  "betaKeepLabel": "14 days",
+  "betaInAppT": "Open this page in Chrome.",
+  "betaInAppText": "You opened it inside an app (Telegram, Instagram…). Google isn’t signed in there, so the group and Google Play won’t let you in. Tap ⋮ → “Open in…” (or “Open in browser”), or press the button.",
+  "betaInAppBtn": "Open in Chrome"
 }

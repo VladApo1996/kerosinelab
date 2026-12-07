@@ -321,6 +321,8 @@ h1 {
 .paper .steps .btn:hover { color: var(--sel); }
 .short p { margin: 0 0 6px; }
 .short p:last-child { margin: 0; }
+.short.inapp { margin: 20px 0 4px; }
+.short.inapp .btn { margin-top: 6px; color: var(--ink); text-decoration: none; }
 
 /* home: beta call-out under the header */
 .beta-strip { background: var(--sel-soft); border-bottom: 1px solid var(--ink); }

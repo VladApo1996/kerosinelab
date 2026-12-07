@@ -49,15 +49,22 @@
       <p>Wobblox — наш желейный блок-пазл. Floppy Tower — шаткая башня из желейных человечков, которая растёт от города к космосу. DProtect: Survivor — 3D-шутер против орды зомби с гигантскими червями-боссами. Прежде чем Google разрешит выпустить игру для всех, её 14 дней должны протестировать настоящие игроки. Присоединяйтесь: это займёт пару минут.</p>
       <p class="note">Только Android. iPhone пока не поддерживается.</p>
 
+      <!-- shown only inside in-app browsers (Telegram, Instagram…): Google isn't signed in there -->
+      <div class="short frame inapp" id="inapp" hidden>
+        <p><b>Откройте эту страницу в Chrome.</b></p>
+        <p>Вы открыли её внутри приложения (Telegram, Instagram…). Там вы не вошли в Google, поэтому группа и Google Play вас не пустят. Нажмите ⋮ → «Открыть в…» (или «Открыть в браузере») либо кнопку ниже.</p>
+        <p><a class="btn" id="inapp-open" href="#">Открыть в Chrome</a></p>
+      </div>
+
       <ol class="steps">
         <li>
           <b>Вступите в группу тестировщиков</b>
-          <span>Откройте группу и нажмите «Присоединиться к группе». Используйте тот же Google-аккаунт, что и на вашем Android-телефоне. Одна группа — для всех наших игр.</span>
+          <span>Откройте группу и нажмите «Присоединиться к группе» рядом с её названием (если попросит — войдите в Google). Используйте тот же Google-аккаунт, что и на вашем Android-телефоне. Одна группа — для всех наших игр.</span>
           <a class="btn" href="https://groups.google.com/g/wobblox-testers" rel="noopener">Открыть группу</a>
         </li>
         <li>
           <b>Станьте тестировщиком</b>
-          <span>Откройте страницу теста нужной игры и нажмите «Стать тестировщиком». Хотите несколько — сделайте это на каждой странице. Если страница недоступна, подождите минуту после шага 1 и попробуйте снова.</span>
+          <span>Откройте страницу теста нужной игры и нажмите «Стать тестировщиком». Хотите несколько — сделайте это на каждой странице. Если пишет «Приложение недоступно», значит, вы ещё не вступили в группу или вошли в другой Google-аккаунт: выполните шаг 1, подождите минуту и попробуйте снова.</span>
           <span class="btns"><a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.blocks" rel="noopener">Wobblox</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.tower" rel="noopener">Floppy Tower</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.dprotectsurvivor" rel="noopener">DProtect: Survivor</a></span>
         </li>
         <li>
@@ -81,6 +88,16 @@
     </article>
   </div>
 </main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  if (!/Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|MicroMessenger|musical_ly|BytedanceWebview|Snapchat|; wv\)/i.test(ua)) return;
+  var box = document.getElementById('inapp'), btn = document.getElementById('inapp-open');
+  box.hidden = false;
+  if (/Android/i.test(ua)) btn.href = 'intent://' + location.host + location.pathname + '#Intent;scheme=https;package=com.android.chrome;end';
+  else btn.parentNode.style.display = 'none';
+})();
+</script>
 
 
 <footer class="foot">

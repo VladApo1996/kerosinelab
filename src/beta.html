@@ -6,6 +6,13 @@
       <p>{{betaLede}}</p>
       <p class="note">{{betaAndroidNote}}</p>
 
+      <!-- shown only inside in-app browsers (Telegram, Instagram…): Google isn't signed in there -->
+      <div class="short frame inapp" id="inapp" hidden>
+        <p><b>{{betaInAppT}}</b></p>
+        <p>{{betaInAppText}}</p>
+        <p><a class="btn" id="inapp-open" href="#">{{betaInAppBtn}}</a></p>
+      </div>
+
       <ol class="steps">
         <li>
           <b>{{betaStep1T}}</b>
@@ -38,3 +45,13 @@
     </article>
   </div>
 </main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  if (!/Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|MicroMessenger|musical_ly|BytedanceWebview|Snapchat|; wv\)/i.test(ua)) return;
+  var box = document.getElementById('inapp'), btn = document.getElementById('inapp-open');
+  box.hidden = false;
+  if (/Android/i.test(ua)) btn.href = 'intent://' + location.host + location.pathname + '#Intent;scheme=https;package=com.android.chrome;end';
+  else btn.parentNode.style.display = 'none';
+})();
+</script>

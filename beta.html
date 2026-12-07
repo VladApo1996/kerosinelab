@@ -49,15 +49,22 @@
       <p>Wobblox is our jelly block puzzle. Floppy Tower is a wobbly tower of jelly guys that climbs from the city toward space. DProtect: Survivor is a 3D zombie-horde shooter with giant worm bosses. Before Google lets us release a game to everyone, real players have to test it for 14 days. Join in: it takes about two minutes.</p>
       <p class="note">Android only. iPhone isn’t supported yet.</p>
 
+      <!-- shown only inside in-app browsers (Telegram, Instagram…): Google isn't signed in there -->
+      <div class="short frame inapp" id="inapp" hidden>
+        <p><b>Open this page in Chrome.</b></p>
+        <p>You opened it inside an app (Telegram, Instagram…). Google isn’t signed in there, so the group and Google Play won’t let you in. Tap ⋮ → “Open in…” (or “Open in browser”), or press the button.</p>
+        <p><a class="btn" id="inapp-open" href="#">Open in Chrome</a></p>
+      </div>
+
       <ol class="steps">
         <li>
           <b>Join the testers group</b>
-          <span>Open the group and press “Join group”. Use the same Google account as on your Android phone. One group covers all our games.</span>
+          <span>Open the group and press “Join group” next to its name (sign in to Google if it asks). Use the same Google account as on your Android phone. One group covers all our games.</span>
           <a class="btn" href="https://groups.google.com/g/wobblox-testers" rel="noopener">Open the group</a>
         </li>
         <li>
           <b>Become a tester</b>
-          <span>Open the test page of the game you want and press “Become a tester”. Want more than one? Do it on each page. If a page says it’s unavailable, wait a minute after step 1 and try again.</span>
+          <span>Open the test page of the game you want and press “Become a tester”. Want more than one? Do it on each page. If it says “App not available”, you haven’t joined the group yet or you’re signed in to another Google account: finish step 1, wait a minute and try again.</span>
           <span class="btns"><a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.blocks" rel="noopener">Wobblox</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.tower" rel="noopener">Floppy Tower</a> <a class="btn" href="https://play.google.com/apps/testing/com.kerosinelab.dprotectsurvivor" rel="noopener">DProtect: Survivor</a></span>
         </li>
         <li>
@@ -81,6 +88,16 @@
     </article>
   </div>
 </main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  if (!/Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|MicroMessenger|musical_ly|BytedanceWebview|Snapchat|; wv\)/i.test(ua)) return;
+  var box = document.getElementById('inapp'), btn = document.getElementById('inapp-open');
+  box.hidden = false;
+  if (/Android/i.test(ua)) btn.href = 'intent://' + location.host + location.pathname + '#Intent;scheme=https;package=com.android.chrome;end';
+  else btn.parentNode.style.display = 'none';
+})();
+</script>
 
 
 <footer class="foot">
