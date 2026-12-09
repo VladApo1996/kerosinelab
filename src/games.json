@@ -56,7 +56,7 @@
     "level": 3,
     "name": "DProtect: Survivor",
     "workingTitle": false,
-    "art": "/assets/dprotect-keyart.jpg",
+    "art": "/assets/dprotect-keyart-2.jpg",
     "platform": "Android",
     "status": "testing",
     "play": null,
@@ -72,9 +72,9 @@
       "ro": "Rezistă în fața unei hoarde de zombi în pustiu. Mișcă-te cu un deget, iar operatorul trage singur. Alege îmbunătățiri la fiecare nivel, adună un arsenal de drone, fulgere și flăcări și doboară viermii uriași care țâșnesc din pământ."
     },
     "alt": {
-      "en": "DProtect: Survivor: a zombie with glowing eyes reaches out as a giant toothed worm bursts through the road at night",
-      "ru": "DProtect: Survivor: зомби со светящимися глазами тянет руку, а за ним из ночной дороги вырывается гигантский зубастый червь",
-      "ro": "DProtect: Survivor: un zombi cu ochi strălucitori întinde mâna, iar un vierme uriaș cu colți țâșnește din drum, noaptea"
+      "en": "DProtect: Survivor: a survivor in a gas mask fires a rifle into a zombie horde as a giant worm, a giant spider and a floating schoolgirl with violet magic close in, and hands claw out of the cracked ground",
+      "ru": "DProtect: Survivor: выживший в противогазе стреляет из автомата по орде зомби, а на него надвигаются гигантский червь, огромный паук и парящая школьница с фиолетовой магией; из треснувшего асфальта тянутся руки",
+      "ro": "DProtect: Survivor: un supraviețuitor cu mască de gaze trage cu pușca în hoarda de zombi, în timp ce un vierme uriaș, un păianjen gigant și o școlăriță care plutește în magie violetă se apropie, iar din asfaltul crăpat ies mâini"
     }
   }
 ]
