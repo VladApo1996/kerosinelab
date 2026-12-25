@@ -11,6 +11,9 @@
 | Политика конфиденциальности | `src/privacy/en.html`, `ru.html`, `ro.html` |
 | Разметка страниц | `src/layout.html`, `src/home.html`, `src/404.html` |
 | Стили и «песочница» с блоками | `assets/site.css`, `assets/site.js` |
+| Логотип в шапке | `assets/logo.svg` |
+| Значок сайта (вкладка браузера, экран телефона) | `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` |
+| Картинка для ссылок в соцсетях и мессенджерах | `assets/og.png` (1200×630) |
 
 Файлы `index.html`, `privacy.html`, `ru/`, `ro/`, `404.html`, `sitemap.xml`, `robots.txt` собираются автоматически — руками их не правим.
 

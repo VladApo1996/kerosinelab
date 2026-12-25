@@ -81,8 +81,8 @@ img { max-width: 100%; }
 /* ---------- header ---------- */
 .top { background: var(--paper); border-bottom: 1px solid var(--ink); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; min-height: 72px; flex-wrap: wrap; }
-.mark { display: inline-flex; align-items: baseline; gap: 0.34em; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; }
-.mark-lab { --o: 3px; padding: 0 2px; color: var(--sel); }
+.mark { display: inline-flex; align-items: center; text-decoration: none; }
+.mark img { display: block; height: 46px; width: auto; }
 .nav { display: flex; gap: 2px; margin-left: auto; font: 500 13px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
 .nav a { padding: 9px 10px; text-decoration: none; border: 1px solid transparent; white-space: nowrap; }
 .nav a:hover,

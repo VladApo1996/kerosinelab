@@ -76,5 +76,31 @@
       "ru": "DProtect: Survivor: выживший в противогазе стреляет из автомата по орде зомби, а на него надвигаются гигантский червь, огромный паук и парящая школьница с фиолетовой магией; из треснувшего асфальта тянутся руки",
       "ro": "DProtect: Survivor: un supraviețuitor cu mască de gaze trage cu pușca în hoarda de zombi, în timp ce un vierme uriaș, un păianjen gigant și o școlăriță care plutește în magie violetă se apropie, iar din asfaltul crăpat ies mâini"
     }
+  },
+  {
+    "id": "off-the-meter",
+    "level": 4,
+    "name": "OFF THE METER",
+    "workingTitle": false,
+    "art": "/assets/off-the-meter.jpg",
+    "platform": "Android",
+    "status": "dev",
+    "play": null,
+    "beta": null,
+    "genre": {
+      "en": "Driving",
+      "ru": "Вождение",
+      "ro": "Condus"
+    },
+    "desc": {
+      "en": "You drive a yellow cab in a foggy city tucked among autumn hills. Long shifts, winding mountain roads, and passengers whose rides don’t always go by the meter. More details soon.",
+      "ru": "Вы — таксист на жёлтом такси в туманном городе среди осенних холмов. Долгие смены, извилистые горные дороги и пассажиры, с которыми не всё идёт по счётчику. Подробности скоро.",
+      "ro": "Conduci un taxi galben într-un oraș cețos, ascuns între dealuri de toamnă. Ture lungi, drumuri de munte șerpuite și pasageri ale căror curse nu merg mereu după aparat. Detalii în curând."
+    },
+    "alt": {
+      "en": "OFF THE METER: a taxi driver in a hoodie leans on a yellow cab with a cup of coffee, above a foggy city in the autumn hills at dusk",
+      "ru": "OFF THE METER: таксист в худи со стаканом кофе опирается на жёлтое такси над туманным городом среди осенних холмов в сумерках",
+      "ro": "OFF THE METER: un taximetrist cu hanorac se sprijină de un taxi galben, cu o cafea în mână, deasupra unui oraș cețos între dealuri de toamnă, la amurg"
+    }
   }
 ]
