@@ -82,7 +82,7 @@
     "level": 4,
     "name": "OFF THE METER",
     "workingTitle": false,
-    "art": "/assets/off-the-meter.jpg",
+    "art": "/assets/off-the-meter-2.jpg",
     "platform": "Android",
     "status": "dev",
     "play": null,
@@ -93,14 +93,14 @@
       "ro": "Condus"
     },
     "desc": {
-      "en": "You’re just a driver in a foggy city tucked among autumn hills. Long nights behind the wheel, winding mountain roads, and rides that don’t always go to plan. More details soon.",
-      "ru": "Вы — простой водитель в туманном городе среди осенних холмов. Долгие ночи за рулём, извилистые горные дороги и поездки, которые не всегда идут по плану. Подробности скоро.",
-      "ro": "Ești un simplu șofer într-un oraș cețos, ascuns între dealuri de toamnă. Nopți lungi la volan, drumuri de munte șerpuite și călătorii care nu merg mereu după plan. Detalii în curând."
+      "en": "You’re just a driver in a foggy city tucked among autumn hills, moving whatever needs moving, people included. Long nights behind the wheel, winding mountain roads, and rides that don’t always go to plan. More details soon.",
+      "ru": "Вы — простой водитель в туманном городе среди осенних холмов: возите всё, что нужно отвезти, и людей тоже. Долгие ночи за рулём, извилистые горные дороги и поездки, которые не всегда идут по плану. Подробности скоро.",
+      "ro": "Ești un simplu șofer într-un oraș cețos, ascuns între dealuri de toamnă: duci tot ce trebuie dus, inclusiv oameni. Nopți lungi la volan, drumuri de munte șerpuite și călătorii care nu merg mereu după plan. Detalii în curând."
     },
     "alt": {
-      "en": "OFF THE METER: a driver in a hoodie leans on a yellow car with a cup of coffee, above a foggy city in the autumn hills at dusk",
-      "ru": "OFF THE METER: водитель в худи со стаканом кофе опирается на жёлтую машину над туманным городом среди осенних холмов в сумерках",
-      "ro": "OFF THE METER: un șofer cu hanorac se sprijină de o mașină galbenă, cu o cafea în mână, deasupra unui oraș cețos între dealuri de toamnă, la amurg"
+      "en": "OFF THE METER: a driver in a hoodie leans on a dark grey car with a cup of coffee, above a foggy city in the autumn hills at dusk",
+      "ru": "OFF THE METER: водитель в худи со стаканом кофе опирается на тёмно-серую машину над туманным городом среди осенних холмов в сумерках",
+      "ro": "OFF THE METER: un șofer cu hanorac se sprijină de o mașină gri-închis, cu o cafea în mână, deasupra unui oraș cețos între dealuri de toamnă, la amurg"
     }
   }
 ]
