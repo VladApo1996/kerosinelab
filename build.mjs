@@ -42,6 +42,8 @@ const games = JSON.parse(read('src/games.json'));
 for (const g of games) {
   for (const f of ['genre', 'desc', 'alt']) for (const l of LANGS) if (!g[f]?.[l]) throw new Error(`games.json "${g.id}" is missing ${f}.${l}`);
   if (!(`status_${g.status}` in dict[DEFAULT])) throw new Error(`games.json "${g.id}": unknown status "${g.status}"`);
+  // platform: one string for every language ("Android") or a text per language
+  if (typeof g.platform !== 'string') for (const l of LANGS) if (!g.platform?.[l]) throw new Error(`games.json "${g.id}" is missing platform.${l}`);
 }
 const layout = read('src/layout.html');
 
@@ -78,8 +80,10 @@ function renderGames(l) {
   const cards = games.map((g) => {
     const no = pad2(g.level);
     const wt = g.workingTitle ? ` <span class="wt">${t.workingTitle}</span>` : '';
+    // a store link says «Google Play», a game played on the web says «Play»
+    const playLabel = /^https:\/\/play\.google\.com\//.test(g.play ?? '') ? t.playOn : t.playNow;
     const play = g.play
-      ? `\n            <p class="level-play"><a class="btn" href="${g.play}" rel="noopener">${t.playOn}</a></p>`
+      ? `\n            <p class="level-play"><a class="btn" href="${g.play}" rel="noopener">${playLabel}</a></p>`
       : g.beta
         ? `\n            <p class="level-play"><a class="btn" href="${base(l)}${g.beta}">${t.joinBeta}</a></p>`
         : '';
@@ -91,7 +95,7 @@ function renderGames(l) {
             <p>${g.desc[l]}</p>
             <dl class="spec">
               <div><dt>${t.specGenre}</dt><dd>${g.genre[l]}</dd></div>
-              <div><dt>${t.specPlatform}</dt><dd>${g.platform}</dd></div>
+              <div><dt>${t.specPlatform}</dt><dd>${typeof g.platform === 'string' ? g.platform : g.platform[l]}</dd></div>
               <div><dt>${t.specStatus}</dt><dd><span class="dot dot-${g.status}"></span>${t[`status_${g.status}`]}</dd></div>
             </dl>${play}
           </div>

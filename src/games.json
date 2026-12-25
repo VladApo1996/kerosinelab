@@ -102,5 +102,35 @@
       "ru": "OFF THE METER: водитель в худи со стаканом кофе опирается на тёмно-серую машину над туманным городом среди осенних холмов в сумерках",
       "ro": "OFF THE METER: un șofer cu hanorac se sprijină de o mașină gri-închis, cu o cafea în mână, deasupra unui oraș cețos între dealuri de toamnă, la amurg"
     }
+  },
+  {
+    "id": "darklore",
+    "level": 5,
+    "name": "Darklore",
+    "workingTitle": false,
+    "art": "/assets/darklore.jpg",
+    "platform": {
+      "en": "Browser",
+      "ru": "Браузер",
+      "ro": "Browser"
+    },
+    "status": "live",
+    "play": "https://darkness-rust.com/wasteland/",
+    "beta": null,
+    "genre": {
+      "en": "MMORPG",
+      "ru": "MMORPG",
+      "ro": "MMORPG"
+    },
+    "desc": {
+      "en": "A dark fantasy MMORPG where you have to survive, grow, craft and build. The game is already out and in active development.",
+      "ru": "MMORPG в духе даркфентези, где нужно выживать, развиваться, крафтить и строиться. Игра уже готова и активно развивается.",
+      "ro": "Un MMORPG în spirit dark fantasy, în care trebuie să supraviețuiești, să evoluezi, să craftezi și să construiești. Jocul este deja lansat și se dezvoltă activ."
+    },
+    "alt": {
+      "en": "Darklore: two survivors by a campfire in a forest at night, under the game’s red logo",
+      "ru": "Darklore: двое выживших у костра в ночном лесу, над ними красный логотип игры",
+      "ro": "Darklore: doi supraviețuitori lângă un foc de tabără într-o pădure, noaptea, sub logoul roșu al jocului"
+    }
   }
 ]
