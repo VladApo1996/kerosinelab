@@ -110,9 +110,9 @@
     "workingTitle": false,
     "art": "/assets/darklore.jpg",
     "platform": {
-      "en": "Browser",
-      "ru": "Браузер",
-      "ro": "Browser"
+      "en": "Browser, Android",
+      "ru": "Браузер, Android",
+      "ro": "Browser, Android"
     },
     "status": "live",
     "play": "https://darkness-rust.com/wasteland/",
